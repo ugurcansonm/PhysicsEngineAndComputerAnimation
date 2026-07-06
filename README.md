@@ -13,3 +13,8 @@ A modular 2D physics engine and interactive simulation suite built from scratch 
 * **Modular Simulation Sandbox:** Features multiple distinct simulation screens showcasing independent physical phenomena (e.g., rigid body arrays, particle decay, or chaotic system boundaries).
 
 ---
+
+<img width="887" height="390" alt="A2" src="https://github.com/user-attachments/assets/6de35ee8-6196-46d7-99a1-b741d798f37f" />
+
+<img width="555" height="418" alt="A1" src="https://github.com/user-attachments/assets/f116fa5d-4720-48dd-9be1-3110ed7b2ca0" />
+
